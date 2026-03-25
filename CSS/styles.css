@@ -1,0 +1,13 @@
+.contenedor {
+  background-color: #4f46e5;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  margin: 50px auto;
+}
+ 
+.contenedor h1 {
+  color: white;
+  margin: 0;
+}
